@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "g1-to-t2"
+version = "0.1.0"
+description = "Retarget PHP's G1 motion-matching databases onto the Booster T2."
+requires-python = ">=3.11"
+# holosoma_retargeting (thirdparty/holosoma) brings mujoco, numpy, scipy, trimesh,
+# viser and cvxpy; setup_env.sh installs it from the pinned submodule
+# holosoma_retargeting compares joint types to MuJoCo enums, which stopped matching in MuJoCo 4
+dependencies = ["holosoma-retargeting", "mujoco==3.8.1"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["g1_to_t2*"]
+
+[tool.setuptools.package-data]
+g1_to_t2 = ["assets/t2/*.xml", "assets/t2/meshes/*.STL"]

@@ -43,6 +43,7 @@ with motion matching. If you already have an exported ONNX pair, go directly to 
 | Guide | Workflow | Requirements |
 |---|---|---|
 | [Motion matching](motion_matching/README.md) | Generate and inspect motion/terrain datasets; upload them for training or add new skills | Conda; no IsaacSim |
+| [G1 -> T2 retargeting](g1_to_t2/README.md) | Retarget the G1 motion-matching databases onto the Booster T2 | Conda; no IsaacSim |
 | [Training and evaluation](wbt_training/README.md) | Train teachers, distill a student, evaluate checkpoints, and export ONNX | Linux/NVIDIA with IsaacSim |
 | [Sim2sim](wbt_training/DEPLOY.md) | Run the exported depth policy in MuJoCo | Holosoma's MuJoCo and inference environments |
 
